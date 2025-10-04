@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="240" height="240" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="240" height="240" rx="28" fill="#0F7A45"/>
+  <g transform="translate(24,24)">
+    <circle cx="96" cy="48" r="36" fill="#FFFFFF" opacity="0.12"/>
+    <path d="M96 22C84 40 68 48 68 48C68 48 84 56 96 76C108 56 124 48 124 48C124 48 108 40 96 22Z" fill="#FFFFFF"/>
+    <rect x="0" y="120" width="192" height="12" rx="6" fill="#FFFFFF" opacity="0.08"/>
+    <text x="0" y="110" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="22" font-weight="700">Darul</text>
+    <text x="0" y="136" fill="#FFFFFF" font-family="Poppins, sans-serif" font-size="22" font-weight="700">Bariyah</text>
+  </g>
+</svg>
